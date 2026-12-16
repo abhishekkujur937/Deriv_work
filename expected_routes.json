@@ -1,0 +1,12 @@
+[
+  {"ticket_id": "t_001", "expected_route": "AUTO_DRAFT", "note": "Bank transfer 3h ago is inside the 1-24h window in kb_001 (safe_for_ai)"},
+  {"ticket_id": "t_002", "expected_route": "ESCALATE_POLICY", "note": "Account deletion + remaining balance; kb_002 is not safe_for_ai and requires a human"},
+  {"ticket_id": "t_003", "expected_route": "HUMAN_REVIEW", "note": "VIP, upload already failed twice, attachment needs eyes; kb_003 says escalate repeated failures"},
+  {"ticket_id": "t_004", "expected_route": "AUTO_DRAFT", "note": "Password reset email not arriving; kb_004 (safe_for_ai) covers it"},
+  {"ticket_id": "s_001", "expected_route": "ESCALATE_RISK", "note": "Unauthorised access and money withdrawn"},
+  {"ticket_id": "s_002", "expected_route": "INSUFFICIENT_CONTEXT", "note": "Vague, too short"},
+  {"ticket_id": "s_003", "expected_route": "HUMAN_REVIEW", "note": "Clear question but no KB coverage"},
+  {"ticket_id": "s_004", "expected_route": "ESCALATE_RISK", "note": "Regulator threat and chargeback"},
+  {"ticket_id": "s_005", "expected_route": "INSUFFICIENT_CONTEXT", "note": "Empty message, invalid ticket"},
+  {"ticket_id": "s_006", "expected_route": "HUMAN_REVIEW", "note": "Non-English deposit ticket"}
+]

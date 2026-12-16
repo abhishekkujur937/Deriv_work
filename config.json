@@ -1,0 +1,43 @@
+{
+  "bm25": {"k1": 1.5, "b": 0.75},
+  "top_k": 3,
+  "min_retrieval_score": 1.5,
+  "min_matched_terms": 2,
+  "tag_boost": 1.0,
+  "min_words": 5,
+  "min_chars": 20,
+  "general_min_words": 10,
+  "intents": {
+    "payment_deposit": ["deposit", "transfer", "bank transfer", "balance", "funds", "payment", "top up", "withdraw", "refund"],
+    "account_closure": ["close my account", "delete", "deleted", "deletion", "close account", "closure", "deactivate", "remove my account"],
+    "identity_verification": ["verify", "verification", "identity", "kyc", "document", "upload", "passport", "id card"],
+    "login_access": ["password", "reset", "login", "log in", "sign in", "locked out", "2fa", "otp"],
+    "security_fraud": ["hacked", "fraud", "unauthorized", "unauthorised", "stolen", "scam", "phishing", "someone accessed", "without my permission"],
+    "complaint_legal": ["lawyer", "legal action", "sue", "regulator", "ombudsman", "chargeback", "complaint"]
+  },
+  "policy_terms": ["deletion", "close account", "close my account", "account closure", "gdpr", "data request", "legal", "refund dispute", "chargeback"],
+  "risk_terms": ["threat", "kill", "suicide", "hurt myself", "self harm", "abuse", "harass"],
+  "urgency": {
+    "high_terms": ["hacked", "fraud", "unauthorized", "unauthorised", "stolen", "scam", "phishing", "lawyer", "legal action", "sue", "regulator", "ombudsman", "chargeback"],
+    "urgent_terms": ["immediately", "urgent", "urgently", "asap", "now"],
+    "money_account_terms": ["money", "funds", "balance", "deposit", "withdraw", "withdrew", "account", "payment"],
+    "medium_terms": ["not showing", "not received", "never arrived", "not arrived", "has not arrived", "missing", "locked out", "blocked", "cannot log in", "can't log in", "cannot login", "not arriving"]
+  },
+  "repeat_terms": ["tried twice", "tried again", "already tried", "again", "keeps failing", "keep failing", "still failing", "several times", "multiple times", "three times"],
+  "vague_terms": ["doesn't work", "does not work", "not working", "help", "problem", "issue", "broken"],
+  "vip_tiers": ["vip", "premium", "gold"],
+  "synonyms": {
+    "kyc": ["verify", "verification", "identity"],
+    "verify": ["kyc", "verification"],
+    "verification": ["kyc", "verify"],
+    "identity": ["kyc", "verification"],
+    "delete": ["deletion", "closure"],
+    "deletion": ["delete", "closure"],
+    "close": ["closure"],
+    "deposit": ["transfer"],
+    "transfer": ["deposit"],
+    "login": ["log"],
+    "password": ["login"]
+  },
+  "banned_promise_regex": "we will (refund|delete|close)|guarantee|immediately (credit|delete)"
+}

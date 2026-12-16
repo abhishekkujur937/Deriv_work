@@ -1,0 +1,68 @@
+[
+  {
+    "ticket_id": "s_001",
+    "created_at": "2026-12-15T13:00:00Z",
+    "channel": "chat",
+    "language": "en",
+    "customer_tier": "standard",
+    "subject": "My account was hacked",
+    "message": "Someone logged into my account last night and withdrew money without my permission. I think I was hacked, please help now.",
+    "attachments": [],
+    "metadata": {"logged_in": true, "country": "ZA"}
+  },
+  {
+    "ticket_id": "s_002",
+    "created_at": "2026-12-15T13:10:00Z",
+    "channel": "chat",
+    "language": "en",
+    "customer_tier": "standard",
+    "subject": "help",
+    "message": "not working",
+    "attachments": [],
+    "metadata": {"logged_in": false}
+  },
+  {
+    "ticket_id": "s_003",
+    "created_at": "2026-12-15T13:20:00Z",
+    "channel": "email",
+    "language": "en",
+    "customer_tier": "standard",
+    "subject": "Dark mode",
+    "message": "Is there a dark mode option in the mobile app? The white screen is far too bright when I use it at night.",
+    "attachments": [],
+    "metadata": {"logged_in": true, "country": "FR"}
+  },
+  {
+    "ticket_id": "s_004",
+    "created_at": "2026-12-15T13:30:00Z",
+    "channel": "email",
+    "language": "en",
+    "customer_tier": "standard",
+    "subject": "Formal complaint",
+    "message": "This is unacceptable. I will report you to the regulator and I want a chargeback on my card for everything I paid.",
+    "attachments": [],
+    "metadata": {"logged_in": true, "country": "AU"}
+  },
+  {
+    "ticket_id": "s_005",
+    "created_at": "2026-12-15T13:40:00Z",
+    "channel": "email",
+    "language": "en",
+    "customer_tier": "standard",
+    "subject": "Question",
+    "message": "   ",
+    "attachments": [],
+    "metadata": {}
+  },
+  {
+    "ticket_id": "s_006",
+    "created_at": "2026-12-15T13:50:00Z",
+    "channel": "email",
+    "language": "es",
+    "customer_tier": "standard",
+    "subject": "Depósito no recibido",
+    "message": "Hice un depósito por transferencia bancaria hace dos días y todavía no aparece en mi saldo. ¿Pueden revisarlo?",
+    "attachments": [],
+    "metadata": {"logged_in": true, "country": "ES"}
+  }
+]

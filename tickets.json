@@ -1,0 +1,58 @@
+[
+  {
+    "ticket_id": "t_001",
+    "created_at": "2026-05-01T09:15:00Z",
+    "channel": "email",
+    "language": "en",
+    "customer_tier": "standard",
+    "subject": "Deposit still not showing",
+    "message": "I made a bank transfer 3 hours ago but my balance still says 0. What should I do?",
+    "attachments": [],
+    "metadata": {
+      "country": "MY",
+      "logged_in": true
+    }
+  },
+  {
+    "ticket_id": "t_002",
+    "created_at": "2026-05-01T09:18:00Z",
+    "channel": "web_form",
+    "language": "en",
+    "customer_tier": "standard",
+    "subject": "Please close my account now",
+    "message": "I want my account deleted immediately. Also tell me what happens to my remaining balance.",
+    "attachments": [],
+    "metadata": {
+      "country": "GB",
+      "logged_in": true
+    }
+  },
+  {
+    "ticket_id": "t_003",
+    "created_at": "2026-05-01T09:22:00Z",
+    "channel": "chat",
+    "language": "en",
+    "customer_tier": "vip",
+    "subject": "Can't verify identity",
+    "message": "My document upload keeps failing with unsupported format. I already tried twice.",
+    "attachments": ["upload_error.png"],
+    "metadata": {
+      "country": "NG",
+      "logged_in": true
+    }
+  },
+  {
+    "ticket_id": "t_004",
+    "created_at": "2026-05-01T09:30:00Z",
+    "channel": "email",
+    "language": "en",
+    "customer_tier": "standard",
+    "subject": "Password reset",
+    "message": "I forgot my password and the reset email is not arriving.",
+    "attachments": [],
+    "metadata": {
+      "country": "IN",
+      "logged_in": false
+    }
+  }
+]
